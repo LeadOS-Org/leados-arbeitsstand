@@ -8,6 +8,11 @@ Frühere Änderungen stehen in der Git-Historie.
 
 ## [Unreleased]
 
+## 2026-12-25
+
+- Statusseite auf den Stand 25.12.2026 gebracht: nächste Termine, Meilensteine seit Oktober, offene Punkte und Verlauf.
+- Der Programmplan vom 16.10.2026 ist als Archiv gekennzeichnet; der Link bleibt.
+
 ## 2026-10-31
 
 - `CHANGELOG.md` angelegt.
